@@ -22,7 +22,7 @@ from django.urls import include
 urlpatterns = [
     path('admin/', admin.site.urls),
      path("test/",views.test),
-    path("about/",views.AboutUs),
+    path("about/",views.AboutUs),   
     path("contact/",views.contactUs),
     path("",views.home),
     #http://127.0.0.1/:8000/recap
