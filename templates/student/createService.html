@@ -1,0 +1,11 @@
+
+<form method = "POST">
+    {% csrf_token %}
+    {{form}}
+     {% comment %} {{form.serviceName | as_crispy_field}}
+     {{form.serviceDescription | as_crispy_field}}
+     {{form.servicePrice | as_crispy_field}}
+     {{form.categoryId | as_crispy_field}} {% endcomment %}
+     
+    <input type="submit" value="Submit">
+</form>
