@@ -21,7 +21,7 @@ from django.urls import include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-     path("test/",views.test),
+    path("test/",views.test),
     path("about/",views.AboutUs),   
     path("contact/",views.contactUs),
     path("",views.home),
@@ -32,7 +32,9 @@ urlpatterns = [
     #app level url config
     path("student/",include("student.urls")),
    # path("student2/",include("student2.urls")),
-    path("employee/",include("employee.urls"))
+    path("employee/",include("employee.urls")),
+    path("core/",include("core.urls"))
+    
     
 
 
